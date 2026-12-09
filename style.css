@@ -603,6 +603,11 @@ footer {
 }
 
 @media (max-width: 768px) {
+    .container {
+        width: 100%;
+        padding: 0 16px;
+    }
+
     .hero {
         padding: 2.5rem 1.5rem;
     }
@@ -650,6 +655,18 @@ footer {
 }
 
 @media (max-width: 576px) {
+    .container {
+        padding: 0 12px;
+    }
+
+    .hero {
+        padding: 2rem 1.1rem;
+    }
+
+    .about-content, .contact-content {
+        padding: 1.6rem 1.2rem;
+    }
+
     .nav-buttons {
         display: grid;
         grid-template-columns: repeat(2, 1fr);

@@ -8,6 +8,7 @@ const APPS = {
   ide:      { name: "Amar IDE",      url: "https://github.com/amarsalman/Project-Amar/releases/latest/download/Amar-IDE.apk" },
   security: { name: "Amar Security", url: "https://github.com/amarsalman/Project-Amar/releases/latest/download/Amar-Security.apk" },
   salman:   { name: "Amar Salman",   url: "https://github.com/amarsalman/Project-Amar/releases/latest/download/Amar-Salman.apk" },
+  downloader: { name: "Amar Downloader", url: "https://github.com/amarsalman/Project-Amar/releases/latest/download/Amar-Downloader.apk" },
 };
 
 export default async function handler(req, res) {

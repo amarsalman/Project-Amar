@@ -73,7 +73,8 @@
 <span class="logo-text">عمار سلمان</span>
 </a>
 
-<nav>
+<button type="button" class="menu-btn" aria-expanded="false" aria-controls="main-nav" onclick="this.setAttribute('aria-expanded', document.getElementById('main-nav').classList.toggle('open'))"><i class="fas fa-bars"></i> القائمة</button>
+<nav id="main-nav">
 <div class="nav-buttons">
 <a href="/" class="nav-btn active">الرئيسية</a>
 <a href="/about/" class="nav-btn">من أنا</a>

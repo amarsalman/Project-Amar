@@ -1,3 +1,5 @@
+@import url('https://fonts.googleapis.com/css2?family=Cairo:wght@700;800&display=swap');
+
 /* إعادة ضبط الأنماط الأساسية */
 * {
     margin: 0;
@@ -440,7 +442,7 @@ main {
     border: none;
     font-size: 1rem;
     cursor: pointer;
-    font-family: 'Cairo', sans-serif;
+    font-family: 'Tajawal', sans-serif;
 }
 
 .contact-link:hover {
@@ -729,5 +731,70 @@ footer {
     
     .nav-btn i {
         display: none;
+    }
+}
+
+/* خط Cairo للاسم في الشريط العلوي (العناوين واخداه من فوق) */
+.logo-text {
+    font-family: 'Cairo', sans-serif;
+}
+
+/* زرار القائمة على الموبايل */
+.menu-btn {
+    display: none;
+}
+
+@media (max-width: 768px) {
+    .menu-btn {
+        display: flex;
+        align-items: center;
+        gap: 0.5rem;
+        min-height: 44px;
+        padding: 0 14px;
+        background-color: #222222;
+        color: white;
+        border: 2px solid transparent;
+        border-radius: var(--border-radius);
+        font: inherit;
+        font-weight: 600;
+        cursor: pointer;
+    }
+
+    .menu-btn[aria-expanded="true"] {
+        border-color: var(--accent-color);
+    }
+
+    header .header-content {
+        flex-direction: row;
+        flex-wrap: wrap;
+        justify-content: space-between;
+        gap: 0;
+    }
+
+    .header-content .logo {
+        font-size: 1.5rem;
+    }
+
+    .menu-btn + nav {
+        display: none;
+        flex: 0 0 100%;
+        margin-top: 0.8rem;
+    }
+
+    .menu-btn + nav.open {
+        display: block;
+    }
+
+    .menu-btn + nav .nav-buttons {
+        display: grid;
+        grid-template-columns: 1fr;
+        gap: 0.4rem;
+        width: 100%;
+    }
+
+    .menu-btn + nav .nav-btn {
+        width: 100%;
+        padding: 0.7rem;
+        font-size: 1rem;
     }
 }
